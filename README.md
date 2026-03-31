@@ -8,6 +8,7 @@
 - Streamlit (интерфейс)
 - OpenAI API 1.0+ (Chat Completions)
 - `pdfplumber` для извлечения текста из PDF
+- `pdf2image`, `pytesseract`, `Pillow` для OCR (сканированные/комбинированные PDF)
 - `python-dotenv` для безопасной загрузки ключей
 - `pydantic` для строгой валидации ответов GPT
 
